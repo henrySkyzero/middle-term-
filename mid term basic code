@@ -1,0 +1,51 @@
+
+poin 25.cpp
+100%
+#include <iostream>
+using namespace std;
+
+
+int main() {
+
+    string nama;
+    long long  harga;
+    string  makanan;
+    double jumlah;
+
+
+    cout << "program total biaya dan ringkasan transaksi"<< endl;
+
+    cout << "Masukkan nama: ";
+    cin >> nama;
+
+    cout << "Masukkan makanan: ";
+    cin >> makanan;
+
+    cout << "Masukkan harga: " ;
+    cin >> harga;
+
+    cout << "Masukkan jumlah: ";
+    cin >> jumlah;
+
+
+
+
+    /// case if dimana lu masukin
+
+
+
+
+
+
+
+    cout << "\n=== ringkasan transaksi beserta total biaya yang anda lakukan ===" << endl;
+    cout <<"nama pembeli :" << nama << endl;
+    cout << "nama makanan :"<< makanan << endl;
+    cout << "jumlah pesanan :" << jumlah << endl;
+    cout << "total biaya pesanan : " << harga * jumlah << endl;
+
+
+
+return 0;
+}
+Displaying poin 25.cpp.
