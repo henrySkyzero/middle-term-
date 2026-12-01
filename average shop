@@ -1,0 +1,51 @@
+#include <iostream>
+using namespace std;
+
+
+int main() {
+    string namaToko;
+    int jumlahHari;
+    double total = 0;
+    double rataRata;
+
+
+    cout << "program hitung rata-rata jualan kamu" << endl;
+
+    cout << "masukkan nama toko   : ";
+    cin >> namaToko;
+
+    cout << "masukkan jumlah hari   :";
+    cin >> jumlahHari;
+
+    cout << "masukkan totaljualan kamu  : ";
+    cin >> total;
+
+
+
+
+
+    /// hitung rata rata jualan lu
+
+
+    for (int i = 1; i <= jumlahHari; i++) {
+        double penjualan;
+        cout << "Masukkan nilai penjualan hari ke-" << i << ": ";
+        cin >> penjualan;
+        total += penjualan;
+    }
+
+
+
+    rataRata = total / jumlahHari;
+
+    /// hasil lu
+
+    cout << "\n=== total jualan anda ===" << endl;
+    cout <<"nama toko :" << namaToko << endl;
+    cout << "jumlah hari  :"<< jumlahHari << endl;
+    cout << "total jualan   :" << total << endl;
+    cout << "rata-rata jualan  : " << rataRata << endl;
+
+
+    return 0;
+}
